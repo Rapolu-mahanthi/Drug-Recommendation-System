@@ -1,4 +1,4 @@
-# 💊 MediRec AI — Advanced Drug Recommendation System
+# 💊  Drug Recommendation System
 
 [![Python](https://img.shields.io/badge/Python-3.8+-blue?style=flat-square&logo=python)](https://python.org)
 [![Flask](https://img.shields.io/badge/Flask-2.3-green?style=flat-square&logo=flask)](https://flask.palletsprojects.com)
